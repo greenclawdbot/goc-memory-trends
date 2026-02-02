@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const SKILL_NAME = 'memory-trends';
+const SKILL_NAME = 'goc-memory-trends';
 const SKILL_VERSION = '1.0.0';
 
 // Skill metadata for registration

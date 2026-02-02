@@ -6,13 +6,13 @@ Detects trending topics across memory files using vector search.
 
 ### Manual Trigger
 ```bash
-clawdbot skill run memory-trends
+clawdbot skill run goc-memory-trends
 ```
 
 ### Cron (Weekly)
 Add to your cron configuration:
 ```
-0 9 * * 1 clawdbot skill run memory-trends  # Every Monday at 9 AM
+0 9 * * 1 clawdbot skill run goc-memory-trends  # Every Monday at 9 AM
 ```
 
 ## How It Works
